@@ -1,0 +1,6 @@
+Isla Huar;Calbuco;1200
+Valle del Elqui; Vicuña;3200
+Laguna del Inca; Los Andes;15600
+Saltos del Laja; Cabrero;3400
+Capillas de Mármol; Chile Chico;12000
+Isla Puluqui;Calbuco;4300
